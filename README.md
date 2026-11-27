@@ -13,7 +13,7 @@ A professional, data-driven academic portfolio compiling advanced business resea
 
 ## Project Breakdowns
 
-### 1. Corporate Macroeconomic & ERP Risk Analysis (Shoprite Group Study)
+### 1. Corporate Macroeconomic & ERP(Enterprise Resource Planning) Risk Analysis (Shoprite Group Study)
 * **File:** [`reports/Corporate_Macroeconomic_ERP_Risk_Analysis_Shoprite_Group_Study.pdf`](reports/Corporate_Macroeconomic_ERP_Risk_Analysis_Shoprite_Group_Study.pdf)
 * **Objective:** A comprehensive business research layout examining the impact of macroeconomic shifts on core enterprise operations.
 * **Core Focus Areas:**
